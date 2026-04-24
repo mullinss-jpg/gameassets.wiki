@@ -26,3 +26,6 @@ The door should be reasonably sized to avoid interference with anything else in 
 
 ### Usability is about making it understandable for the end user
 The light above the door must get the attention of the user. The door should be designed in a way that it is clearly a door and any puzzles connected to opening it must make sense and be understandable, even if the puzzle is challenging. 
+
+### Intellectual property is about not stealing other people's work
+The design for the door mustn't be copy of anyone else's space door. Tutorials on how to animate the door or anything like that should be avoided.
